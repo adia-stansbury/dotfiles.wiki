@@ -1,3 +1,5 @@
+Vim plugins: https://github.com/VundleVim/Vundle.vim
+
 https://robots.thoughtbot.com/how-to-do-90-of-what-plugins-do-with-just-vim
 
 https://github.com/postmodern/chruby Default ruby version is set at ~/.zshrc
