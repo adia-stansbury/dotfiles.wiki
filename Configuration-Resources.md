@@ -2,7 +2,8 @@ Vim plugins: https://github.com/VundleVim/Vundle.vim
 
 https://robots.thoughtbot.com/how-to-do-90-of-what-plugins-do-with-just-vim
 
-https://github.com/postmodern/chruby Default ruby version is set at ~/.zshrc
+Install ruby: ruby-install - works well with chruby.
+Manage ruby version: https://github.com/postmodern/chruby Default ruby version is set at ~/.zshrc
 
 https://gist.github.com/jbinto/7ca227b3118e2a83ef7c
 Documentation from terminal: http://www.jstorimer.com/blogs/workingwithcode/7766081-5-reasons-you-should-use-ri-to-read-ruby-documentation
