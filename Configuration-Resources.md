@@ -1,3 +1,6 @@
+* need to install another git to get git autocomplete to work, or else uses system one
+`brew install git bash-completion`
+
 Vim plugins: https://github.com/VundleVim/Vundle.vim
 
 https://robots.thoughtbot.com/how-to-do-90-of-what-plugins-do-with-just-vim
